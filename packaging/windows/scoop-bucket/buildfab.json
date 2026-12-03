@@ -1,19 +1,19 @@
 {
-    "version": "0.33.1",
+    "version": "0.35.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AlexBurnes/buildfab/releases/download/v0.33.1/buildfab_windows_amd64.zip",
+            "url": "https://github.com/AlexBurnes/buildfab/releases/download/v0.35.1/buildfab_windows_amd64.zip",
             "bin": [
                 "buildfab.exe"
             ],
-            "hash": "1f9c117f78ed0c483dc8f3118cbdd7c4f100225c7d6d43dcd52c1dcef05e3512"
+            "hash": "3d5d30d0e5242a0fed71cebe5d5fbf24c26cea2363811248f24a6da9a8199129"
         },
         "arm64": {
-            "url": "https://github.com/AlexBurnes/buildfab/releases/download/v0.33.1/buildfab_windows_arm64.zip",
+            "url": "https://github.com/AlexBurnes/buildfab/releases/download/v0.35.1/buildfab_windows_arm64.zip",
             "bin": [
                 "buildfab.exe"
             ],
-            "hash": "b793fc25d8a61db72ff6adcc10ba51fab2dcfa50853ea67414ab3590aa75dc60"
+            "hash": "7722c4baf83cda8e264ff6410f770ebac5b00889d9b9ff22732f630dcb5cb31a"
         }
     },
     "homepage": "https://github.com/AlexBurnes/buildfab",
